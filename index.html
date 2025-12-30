@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="toggle-buttons">
+      <button id="loginBtn">Login</button>
+      <button id="signupBtn">Signup</button>
+    </div>
+
+    <!-- LOGIN FORM -->
+    <div class="form-box" id="loginForm">
+      <h2>Login</h2>
+      <input type="email" id="loginEmail" placeholder="Email">
+      <input type="text" id="loginContact" placeholder="Contact Number">
+      <button onclick="login()">Login</button>
+    </div>
+
+    <!-- SIGNUP FORM -->
+    <div class="form-box" id="signupForm">
+      <h2>Signup</h2>
+      <input type="text" id="signupName" placeholder="Full Name">
+      <input type="email" id="signupEmail" placeholder="Email">
+      <input type="text" id="signupContact" placeholder="Contact Number">
+      <input type="number" id="signupAge" placeholder="Age">
+      <button onclick="signup()">Signup</button>
+    </div>
+
+    <pre id="result"></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

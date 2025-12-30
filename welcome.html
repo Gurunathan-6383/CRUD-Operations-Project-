@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Welcome</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #f0f2f5;
+      font-family: Arial;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h1 id="msg"></h1>
+  <p>Have a great day 😊</p>
+</div>
+
+<script>
+  const user = localStorage.getItem("loggedUser");
+  if (!user) location.href = "index.html";
+  document.getElementById("msg").innerText = "Welcome, " + user;
+</script>
+
+</body>
+</html>
